@@ -1,0 +1,16 @@
+Acme Robotics — Product FAQ
+
+What is the AcmeBot X1?
+The AcmeBot X1 is a compact warehouse robot designed for inventory scanning and shelf replenishment. It uses LiDAR navigation and can operate 8 hours on a single battery charge.
+
+What software integrates with AcmeBot X1?
+AcmeBot X1 ships with REST and MQTT APIs. Official integrations exist for SAP, Oracle WMS, and Shopify Fulfillment. Custom integrations are supported via our Python SDK (acmebot-sdk).
+
+What is the warranty period?
+Hardware warranty is 24 months from delivery. Extended warranty (36 months) is available as an add-on. Software updates are included for the life of the device.
+
+How do I request a demo?
+Contact sales@acmerobotics.com or call +1-800-555-0199. Demos are typically scheduled within 5 business days. On-site demos are available in the US, UK, and Germany.
+
+What training is included?
+Every purchase includes 2 days of on-site operator training. Additional train-the-trainer sessions can be booked through your account manager.

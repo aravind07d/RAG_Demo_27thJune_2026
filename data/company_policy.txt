@@ -1,0 +1,13 @@
+Acme Robotics — Employee Handbook (excerpt)
+
+Remote Work Policy:
+All full-time employees may work remotely up to 3 days per week. Managers must approve the schedule quarterly. Core collaboration hours are 10:00 AM to 3:00 PM in the employee's local timezone.
+
+Paid Time Off:
+New employees receive 15 days of PTO per year. After 3 years of service, PTO increases to 20 days. Unused PTO rolls over up to 5 days into the next calendar year.
+
+Expense Reimbursement:
+Business travel expenses require pre-approval for amounts over $500. Receipts must be submitted within 30 days through the internal ExpensePortal system. The daily meal allowance for domestic travel is $75.
+
+Security:
+Employees must use company-issued laptops with full-disk encryption. Multi-factor authentication (MFA) is mandatory for all internal systems. Report suspected phishing to security@acmerobotics.com within 1 hour.
